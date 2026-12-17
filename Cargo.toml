@@ -1,0 +1,11 @@
+[package]
+name = "frogger_rust"
+version = "0.1.0"
+edition = "2021"
+description = "Native Rust arcade Frogger clone with embedded graphics, palettes, AY-3-8910 audio, and gamepad support"
+
+[dependencies]
+macroquad = "0.4.16"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc = { version = "0.2", package = "objc-rs" }

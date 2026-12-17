@@ -1,0 +1,4 @@
+target/
+roms/
+*.zip
+.DS_Store
